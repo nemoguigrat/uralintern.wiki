@@ -3,7 +3,7 @@
 
 ### Пользватель
 /api/user/login - Запрос для авторизации пользователя
-#### Headers:
+* #### Headers:
 Content-Type : application/json
 
 #### Тело запроса : 
