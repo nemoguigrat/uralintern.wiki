@@ -139,7 +139,7 @@ Authorization: Token <token>
             "username": *
             "team_name": *
             "internship": *
-            "image": null,
+            "image": _image-link_,
             "social_url": *
             "event": *
             "stages": [
@@ -324,6 +324,76 @@ Authorization: Token <token>
             "competence4": *
         }
 }
+```
+
+***
+
+# Другие запросы
+
+***
+
+### Состав команд для кураторов, экспертов и администраторов
+**GET** @host/api/expert/teams
+
+**Заголовки:**
+
+Content-Type : application/json
+
+Authorization: Token <token>
+
+**Тело ответа** :
+
+```
+{
+    "teams": {
+        "<team-name>": [
+            {
+                "id": *
+                "username": *
+                "team_name": *
+                "internship": *
+                "image": _image_link_
+                "social_url": *
+                "event": *
+                "stages": [
+                    {
+                        "id": *
+                        "stage_name": *
+                    }
+                ]
+            }
+        ]
+    }
+}
+
+```
+
+***
+
+### Этапы мероприятия
+**GET** @host/api/stages/@int:event_id
+
+**Заголовки:**
+
+Content-Type : application/json
+
+Authorization: Token <token>
+
+**Тело ответа** :
+
+```
+{
+    "stages": [
+        {
+            "id": *
+            "stage_name": *
+            "date": YYYY-MM-DD
+            "is_active": true/false
+            "event": *
+        }
+    ]
+}
+
 ```
 
 ***
