@@ -54,6 +54,7 @@ Authorization: Token <token>
     }
 }
 ```
+***
 
 # Стажер
 
