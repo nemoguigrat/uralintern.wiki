@@ -40,7 +40,7 @@ Content-Type : application/json
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** : 
 ```
@@ -67,7 +67,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
@@ -115,7 +115,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
@@ -163,7 +163,7 @@ Authorization: Token <token>
 
 Content-Type : multipart/form-data
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело запроса** :
 
@@ -186,7 +186,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
@@ -211,7 +211,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
@@ -241,7 +241,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
@@ -271,7 +271,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
@@ -309,7 +309,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело запроса** :
 
@@ -340,7 +340,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
@@ -378,7 +378,7 @@ Authorization: Token <token>
 
 Content-Type : application/json
 
-Authorization: Token <token>
+Authorization: Token < token>
 
 **Тело ответа** :
 
